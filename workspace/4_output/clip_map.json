@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "source_dir": "/Users/apple/Downloads/video editing skill/workspace/2_raw_clips",
+  "total_discovered_clips": 4,
+  "clips": [
+    {
+      "slot": 0,
+      "path": "/Users/apple/Downloads/video editing skill/workspace/2_raw_clips/DSC_0094.mp4",
+      "original_name": "DSC_0094.mp4"
+    },
+    {
+      "slot": 1,
+      "path": "/Users/apple/Downloads/video editing skill/workspace/2_raw_clips/IMG_4821.mp4",
+      "original_name": "IMG_4821.mp4"
+    },
+    {
+      "slot": 2,
+      "path": "/Users/apple/Downloads/video editing skill/workspace/2_raw_clips/PXL_20261220_195012.mp4",
+      "original_name": "PXL_20261220_195012.mp4"
+    },
+    {
+      "slot": 3,
+      "path": "/Users/apple/Downloads/video editing skill/workspace/2_raw_clips/VID_clip_sunset.mp4",
+      "original_name": "VID_clip_sunset.mp4"
+    }
+  ]
+}

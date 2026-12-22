@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "source": {
+    "path": "/Users/apple/Downloads/video editing skill/workspace/1_reference/ref.mp4",
+    "width": 1280,
+    "height": 720,
+    "aspect_ratio": "16:9",
+    "fps": 30.0,
+    "fps_rational": "30/1",
+    "total_frames": 180,
+    "duration_sec": 6.0,
+    "has_audio": true,
+    "is_vfr": false,
+    "codec": "h264"
+  },
+  "detector": "pyscenedetect_adaptive",
+  "audio": {
+    "has_audio": true,
+    "ref_audio_path": "/Users/apple/Downloads/video editing skill/workspace/.cache/ref_audio.wav",
+    "bpm": 117.45,
+    "beats_sec": [
+      0.5341,
+      1.0217,
+      1.5325,
+      2.0434,
+      2.531,
+      3.0418,
+      3.5294,
+      4.0403,
+      4.5279,
+      5.0387,
+      5.5263
+    ],
+    "silent": false
+  },
+  "total_shots": 4,
+  "total_frames_check": 180,
+  "shots": [
+    {
+      "slot": 0,
+      "start_frame": 0,
+      "end_frame": 45,
+      "duration_frames": 45,
+      "start_sec": 0.0,
+      "end_sec": 1.5,
+      "duration_sec": 1.5,
+      "on_beat": false,
+      "beat_offset_ms": -534.1,
+      "nearest_beat_sec": 0.5341,
+      "sfx_cue": null
+    },
+    {
+      "slot": 1,
+      "start_frame": 45,
+      "end_frame": 90,
+      "duration_frames": 45,
+      "start_sec": 1.5,
+      "end_sec": 3.0,
+      "duration_sec": 1.5,
+      "on_beat": true,
+      "beat_offset_ms": -32.5,
+      "nearest_beat_sec": 1.5325,
+      "sfx_cue": "bass_hit"
+    },
+    {
+      "slot": 2,
+      "start_frame": 90,
+      "end_frame": 135,
+      "duration_frames": 45,
+      "start_sec": 3.0,
+      "end_sec": 4.5,
+      "duration_sec": 1.5,
+      "on_beat": true,
+      "beat_offset_ms": -41.8,
+      "nearest_beat_sec": 3.0418,
+      "sfx_cue": "whoosh_fast"
+    },
+    {
+      "slot": 3,
+      "start_frame": 135,
+      "end_frame": 180,
+      "duration_frames": 45,
+      "start_sec": 4.5,
+      "end_sec": 6.0,
+      "duration_sec": 1.5,
+      "on_beat": true,
+      "beat_offset_ms": -27.9,
+      "nearest_beat_sec": 4.5279,
+      "sfx_cue": "bass_hit"
+    }
+  ],
+  "sfx_events": [
+    {
+      "slot": 1,
+      "timestamp_sec": 1.5,
+      "cue": "bass_hit",
+      "reason": "beat_aligned_cut"
+    },
+    {
+      "slot": 2,
+      "timestamp_sec": 3.0,
+      "cue": "whoosh_fast",
+      "reason": "beat_aligned_cut"
+    },
+    {
+      "slot": 3,
+      "timestamp_sec": 3.62,
+      "cue": "riser",
+      "reason": "lead_in_to_final_beat_cut"
+    },
+    {
+      "slot": 3,
+      "timestamp_sec": 4.5,
+      "cue": "bass_hit",
+      "reason": "beat_aligned_cut"
+    }
+  ]
+}

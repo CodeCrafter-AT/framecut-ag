@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "output": "/Users/apple/Downloads/video editing skill/workspace/4_output/preview_draft.mp4",
+  "blueprint": "/Users/apple/Downloads/video editing skill/workspace/4_output/edit_blueprint.json",
+  "file_size_bytes": 524769,
+  "expected": {
+    "resolution": "1280x720",
+    "fps": 30.0,
+    "frames": 180,
+    "duration_sec": 6.0
+  },
+  "actual": {
+    "resolution": "1280x720",
+    "fps": 30.0,
+    "frames": 180,
+    "duration_sec": 6.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "integrated_lufs": -14.18
+  },
+  "diff": {
+    "frames": 0,
+    "duration_sec": 0.0
+  },
+  "checks": {
+    "file_exists_nonzero": true,
+    "resolution_match": true,
+    "fps_match": true,
+    "audio_stream_present": true,
+    "duration_within_1_frame": true
+  },
+  "failures": []
+}
