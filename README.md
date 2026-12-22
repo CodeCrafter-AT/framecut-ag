@@ -1,4 +1,4 @@
-# antigravity-master-video-editor
+# Antigravity-master-video-editor
 
 A **100% local, open-source Google Antigravity skill** that analyzes a reference video's exact frame-level cuts and audio beats, then sequences, speed-ramps, center-crops, color-grades (with 3D `.cube` LUTs), mixes beat-aligned SFX, and renders your raw clips to match it frame-for-frame — using Python 3.10+, FFmpeg, and low-RAM segment-by-segment processing.
 
